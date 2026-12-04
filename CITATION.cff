@@ -1,0 +1,46 @@
+{
+  "abstract": "Rōryūgen Sensei idan narabini chiken records medical discussions and cases associated with Hara Rōryū. Kyoto University Library catalogues the manuscript under Imura Atsushi (Seiken) in the Fujikawa Collection. This AI-assisted transcription preserves manuscript writing, kana, and annotations and has yet to receive expert review.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "cff-version": "1.2.0",
+  "doi": "10.5281/zenodo.24812171",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫學寫本",
+    "Medical Manuscripts",
+    "歷史病例",
+    "Historical Case Records",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "老柳原先生醫談並治驗",
+    "RB00005825"
+  ],
+  "message": "請引用使用版本與原圖位置。 Cite the version DOI and source canvas.",
+  "references": [
+    {
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24774110",
+      "title": "《老柳原先生醫談並治驗》OCR 與 Claude 影像初錄",
+      "type": "data",
+      "version": "0.2.0"
+    }
+  ],
+  "title": "老柳原先生醫談並治驗(京都大學 RB00005825,寫本)轉錄 / Rōryūgen Sensei idan narabini chiken [Medical Discussions and Cases of Hara Rōryū]: Transcription",
+  "type": "dataset",
+  "url": "https://doi.org/10.5281/zenodo.24812171",
+  "version": "0.3.0"
+}
