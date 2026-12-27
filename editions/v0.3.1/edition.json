@@ -1,0 +1,17 @@
+{
+  "title": "老柳原先生醫談並治驗",
+  "series": "10.5281/zenodo.24774109",
+  "version": "0.3.1",
+  "source_doi": "10.5281/zenodo.24812171",
+  "source_zip_sha256": "c8126475e97a76176e0387a95daf8dfd2f4dc20fc323fd748c81e226c1ea5bb9",
+  "source_document_sha256": "49f99ab18a1610483476237a114b8209043fbf9a4ccdba8179bfee22bb753013",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 3,
+  "pending": 0,
+  "units": 863,
+  "pages": 45,
+  "characters": 16875
+}

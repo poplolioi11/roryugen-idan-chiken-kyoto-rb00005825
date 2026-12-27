@@ -1,0 +1,83 @@
+{
+  "title": "老柳原先生醫談並治驗",
+  "series": "10.5281/zenodo.24774109",
+  "version": "0.3.1",
+  "source_doi": "10.5281/zenodo.24812171",
+  "source_zip_sha256": "c8126475e97a76176e0387a95daf8dfd2f4dc20fc323fd748c81e226c1ea5bb9",
+  "source_document_sha256": "49f99ab18a1610483476237a114b8209043fbf9a4ccdba8179bfee22bb753013",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "d8e6c3f3a66677a6445ad603319cc5cbcea31b365d424384504bb62946ce6c44",
+      "page": 8,
+      "unit": "p008-c017",
+      "position": {
+        "old": [
+          12,
+          13
+        ],
+        "new": [
+          12,
+          13
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "急",
+      "after": "意",
+      "alternative": null,
+      "evidence": "重文符號上方可見立、日、心三層，合意。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "f2562882e540ffc3962f3197bcf7f4b168f3dfed0a0ef9a34227c9cbc8692b8b",
+      "page": 23,
+      "unit": "p023-c011",
+      "position": {
+        "old": [
+          18,
+          19
+        ],
+        "new": [
+          18,
+          19
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "細",
+      "after": "蛔",
+      "alternative": null,
+      "evidence": "住上字左虫下有挑筆，右框又包小框，合回。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "d8e6c3f3a66677a6445ad603319cc5cbcea31b365d424384504bb62946ce6c44",
+      "page": 8,
+      "unit": "p008-c008",
+      "position": {
+        "old": [
+          27,
+          28
+        ],
+        "new": [
+          27,
+          29
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "左",
+      "after": "ナル",
+      "alternative": null,
+      "evidence": "虫、モ間上為ナ交筆，下為ル兩筆，兩字分立，應作一字換兩假名。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
